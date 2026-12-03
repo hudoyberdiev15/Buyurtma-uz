@@ -19,7 +19,7 @@ window.CONFIG = {
       "n": "Tovuq",
       "p": 25000,
       "d": "Yangi butun tovuq. Qovurish, dimlash va palov uchun.",
-      "img": "images/01-tovuq.jpg",
+      "img": "01-tovuq.jpg",
       "on": true
     },
     {
@@ -27,7 +27,7 @@ window.CONFIG = {
       "n": "Son",
       "p": 25000,
       "d": "Yumshoq va sersuv tovuq soni. Qovurish, gril va tandir uchun.",
-      "img": "images/02-son.jpg",
+      "img": "02-son.jpg",
       "on": true
     },
     {
@@ -35,7 +35,7 @@ window.CONFIG = {
       "n": "Qanot",
       "p": 34000,
       "d": "Yangi tovuq qanoti. Qovurish, gril va sous bilan pishirish uchun.",
-      "img": "images/03-qanot.jpg",
+      "img": "03-qanot.jpg",
       "on": true
     },
     {
@@ -43,7 +43,7 @@ window.CONFIG = {
       "n": "Golen",
       "p": 34000,
       "d": "Tovuq goleni. Sho‘rva va qovurma uchun juda mos.",
-      "img": "images/04-golen.jpg",
+      "img": "04-golen.jpg",
       "on": true
     },
     {
@@ -51,7 +51,7 @@ window.CONFIG = {
       "n": "File",
       "p": 45000,
       "d": "Suyaksiz tovuq koʻkragi. Yogʻi kam, parhezbop.",
-      "img": "images/05-file.jpg",
+      "img": "05-file.jpg",
       "on": true
     },
     {
@@ -59,7 +59,7 @@ window.CONFIG = {
       "n": "Oʻrdak lahm",
       "p": 35000,
       "d": "Muzlatilgan oʻrdak lahm goʻshti. Toʻyimli, dimlama va qovurish uchun.",
-      "img": "images/06-o-rdak_lahm.jpg",
+      "img": "06-o-rdak_lahm.jpg",
       "on": true
     },
     {
@@ -67,7 +67,7 @@ window.CONFIG = {
       "n": "Oʻrdak tire",
       "p": 33000,
       "d": "Qadoqlangan oʻrdak tire. Dimlama va tandir uchun qulay.",
-      "img": "images/07-o-rdak_tire.jpg",
+      "img": "07-o-rdak_tire.jpg",
       "on": true
     },
     {
@@ -75,7 +75,7 @@ window.CONFIG = {
       "n": "Tandir",
       "p": 46000,
       "d": "Qizargan, xushboʻy tandir tovuq.",
-      "img": "images/08-tandir.jpg",
+      "img": "08-tandir.jpg",
       "on": true
     },
     {
@@ -83,7 +83,7 @@ window.CONFIG = {
       "n": "Butaka",
       "p": 12000,
       "d": "Suyaksiz tovuq goʻshti boʻlaklari. Kabob, qovurma va palov uchun.",
-      "img": "images/09-butaka.jpg",
+      "img": "09-butaka.jpg",
       "on": true
     },
     {
@@ -91,7 +91,7 @@ window.CONFIG = {
       "n": "Jigar",
       "p": 8000,
       "d": "Yangi tovuq jigari. Qovurma va kabob uchun.",
-      "img": "images/10-jigar.jpg",
+      "img": "10-jigar.jpg",
       "on": true
     }
   ]
